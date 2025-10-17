@@ -1,0 +1,26 @@
+// Genre-to-Bootstrap color mapping
+// Used to assign color badges or styles to movie genres
+export const genreColours = {
+  action: "danger",
+  adventure: "success",
+  animation: "warning",
+  biography: "info",
+  comedy: "primary",
+  crime: "dark",
+  documentary: "success",
+  drama: "primary",
+  family: "primary",
+  fantasy: "info",
+  history: "warning",
+  horror: "danger",
+  music: "info",
+  musical: "info",
+  mystery: "dark",
+  romance: "danger",
+  scifi: "primary",
+  sport: "success",
+  thriller: "dark",
+  war: "dark",
+  western: "warning",
+  default: "secondary",
+};
